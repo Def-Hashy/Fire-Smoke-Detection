@@ -1,0 +1,13 @@
+names:
+- fire
+- smoke
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: fire-and-smoke-detection-orehk-omua1
+  url: https://universe.roboflow.com/cyphernet/fire-and-smoke-detection-orehk-omua1/dataset/1
+  version: 1
+  workspace: cyphernet
+test: ../test/images
+train: ../train/images
+val: ../valid/images
